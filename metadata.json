@@ -1,0 +1,10 @@
+{
+  "name": "Sona AI",
+  "description": "Hands-free voice and text AI assistant with OpenAI, Gemini fallback, ElevenLabs hyper-realistic voice, Sarvam vernacular support, background listening, and offline mode.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

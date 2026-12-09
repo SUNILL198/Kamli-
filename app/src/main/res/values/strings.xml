@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sona AI</string>
+    <string name="sona_subtitle">Hands-Free Voice &amp; Text Companion</string>
+    <string name="nav_voice">Voice Orb</string>
+    <string name="nav_chat">Text Chat</string>
+    <string name="nav_providers">API Hub</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_thinking">Sona is thinking…</string>
+    <string name="status_speaking">Speaking…</string>
+    <string name="status_offline">Offline Mode</string>
+    <string name="status_background_active">Background Listening Active</string>
+    <string name="notification_channel_name">Sona AI Background Voice</string>
+    <string name="notification_channel_desc">Keeps Sona AI ready for hands-free voice commands in the background</string>
+    <string name="mic_permission_rationale">Microphone access lets Sona hear your voice hands-free like Alexa and Siri.</string>
+    <string name="cd_companion_art">Sona AI Royal Lavender Companion Illustration</string>
+    <string name="cd_voice_orb">Interactive Voice Assistant Orb</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_mic_toggle">Toggle voice listening</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+</resources>
